@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sass puzzle</title>
 </head>
+
 <body>
   <header class="header">
     <ul class="header__wrapper">
@@ -16,18 +18,21 @@
   <div class="wrapper__side-main">
     <aside class="sidebar"></aside>
     <main class="main">
-      <div class="main__back-ground">
-        <div class="main__box is-purple"></div>
-      </div>
-      <div class="main__back-ground">
-        <div class="main__box is-orange"></div>
-      </div>
-      <div class="main__back-ground">
-        <div class="main__box is-blue"></div>
-      </div>
+      <ul class="main__wrapper">
+        <li class="main__back-ground">
+          <div class="main__box is-purple"></div>
+        </li>
+        <li class="main__back-ground">
+          <div class="main__box is-orange"></div>
+        </li>
+        <li class="main__back-ground">
+          <div class="main__box is-blue"></div>
+        </li>
+      </ul>
     </main>
   </div>
   <footer class="footer"></footer>
   <script type="module" src="./js/index.js"></script>
 </body>
+
 </html>
