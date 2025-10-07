@@ -1,19 +1,16 @@
 @use 'variable' as var;
+@use 'mixin' as mix;
 
 .header {
+  @include mix.size(400px, 100px);
   background-color: var.$navy;
-  height: 100px;
-  width: 400px;
   padding-top: 20px;
   box-sizing: border-box;
 
   &__wrapper {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    @include mix.flexStyle(space-between, center);
+    @include mix.size(160px, 60px);
     background-color: var.$white;
-    width: 160px;
-    height: 60px;
     padding: 0 10px;
     margin: 0 20px 0 auto;
     box-sizing: border-box;
@@ -25,9 +22,8 @@
   $color : nth(var.$buttonColor, $index_key);
 
   .is-#{$className} {
+    @include mix.size(40px, 40px);
     background-color: $color;
-    width: 40px;
-    height: 40px;
   }
 }
 
@@ -36,40 +32,32 @@
 }
 
 .sidebar {
+  @include mix.size(150px, 250px);
   background-color: var.$green;
-  width: 150px;
-  height: 250px;
 }
 
 .main__wrapper {
+  @include mix.size(250px, 250px);
   background-color: var.$red;
-  width: 250px;
-  height: 250px;
 
   &__list {
     margin: 40px 0 0 40px;
 
     &__back-ground {
+      @include mix.size(150px, 50px);
       background-color: var.$white;
-      width: 150px;
-      height: 50px;
       margin-bottom: 10px;
       padding: 5px;
       box-sizing: border-box;
-      display: flex;
-      align-items: center;
-      justify-content: center;
 
       &__box {
-        width: 140px;
-        height: 40px;
+        @include mix.size(140px, 40px);
       }
     }
   }
 }
 
 .footer {
+  @include mix.size(400px, 100px);
   background-color: var.$brown;
-  width: 400px;
-  height: 100px;
 }
