@@ -33,7 +33,6 @@
 
 .wrapper__side-main {
   display: flex;
-
 }
 
 .sidebar {
@@ -42,30 +41,30 @@
   height: 250px;
 }
 
-.main {
+.main__wrapper {
   background-color: var.$red;
   width: 250px;
   height: 250px;
 
-  &__wrapper {
+  &__list {
     margin: 40px 0 0 40px;
-  }
 
-  &__back-ground {
-    background-color: var.$white;
-    width: 150px;
-    height: 50px;
-    margin-bottom: 10px;
-    padding: 5px;
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
+    &__back-ground {
+      background-color: var.$white;
+      width: 150px;
+      height: 50px;
+      margin-bottom: 10px;
+      padding: 5px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
 
-  &__box {
-    width: 140px;
-    height: 40px;
+      &__box {
+        width: 140px;
+        height: 40px;
+      }
+    }
   }
 }
 
