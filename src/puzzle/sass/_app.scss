@@ -1,0 +1,12 @@
+@use 'variable' as var;
+
+.header {
+  background-color: var.$navy;
+  height: 100px;
+  width: 400px;
+
+    &__wrapper {
+      display: flex;
+      justify-content: end;
+    }
+}
