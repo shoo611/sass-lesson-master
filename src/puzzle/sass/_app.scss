@@ -4,9 +4,28 @@
   background-color: var.$navy;
   height: 100px;
   width: 400px;
+  padding-top: 20px;
+  box-sizing: border-box;
 
     &__wrapper {
       display: flex;
-      justify-content: end;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var.$white;
+      width: 160px;
+      height: 60px;
+      padding: 0 10px;
+      margin: 0 20px 0 auto;
+      box-sizing: border-box;
     }
+  }
+
+@each $className in var.$classNames {
+  $index_key : index(var.$classNames, $className);
+  $color : nth(var.$buttonColor, $index_key);
+  .is-#{$className} {
+    background-color: $color;
+    width: 40px;
+    height: 40px;
+  }
 }
