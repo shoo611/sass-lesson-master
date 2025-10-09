@@ -1,0 +1,57 @@
+@use 'variable' as var;
+@use 'mixin' as mix;
+
+.header {
+  @include mix.size(400px, 100px, navy);
+  padding-top: 20px;
+  box-sizing: border-box;
+
+  &__wrapper {
+    @include mix.flexStyle(space-between, center);
+    @include mix.size(160px, 60px, white);
+    padding: 0 10px;
+    margin: 0 20px 0 auto;
+    box-sizing: border-box;
+  }
+}
+
+@each $className in var.$classNames {
+  $index_key : index(var.$classNames, $className);
+  $color : nth(var.$buttonColor, $index_key);
+
+  .is-#{$className} {
+    @include mix.size(40px, 40px);
+    background-color: $color;
+  }
+}
+
+.wrapper__side-main {
+  display: flex;
+}
+
+.sidebar {
+  @include mix.size(150px, 250px, green);
+}
+
+.main__wrapper {
+  @include mix.size(250px, 250px, red);
+
+  &__list {
+    margin: 40px 0 0 40px;
+
+    &__back-ground {
+      @include mix.size(150px, 50px, white);
+      margin-bottom: 10px;
+      padding: 5px;
+      box-sizing: border-box;
+
+      &__box {
+        @include mix.size(140px, 40px);
+      }
+    }
+  }
+}
+
+.footer {
+  @include mix.size(400px, 100px, brown);
+}

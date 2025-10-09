@@ -1,0 +1,15 @@
+@use 'sass:map';
+@use 'variable' as var;
+
+@mixin flexStyle($justify, $align) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin size($width, $height, $color: null) {
+  width: $width;
+  height: $height;
+  @if $color != null {background-color: map.get(var.$colors, $color);
+  }
+}
