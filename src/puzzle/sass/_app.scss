@@ -2,15 +2,13 @@
 @use 'mixin' as mix;
 
 .header {
-  @include mix.size(400px, 100px);
-  background-color: var.$navy;
+  @include mix.size(400px, 100px, navy);
   padding-top: 20px;
   box-sizing: border-box;
 
   &__wrapper {
     @include mix.flexStyle(space-between, center);
-    @include mix.size(160px, 60px);
-    background-color: var.$white;
+    @include mix.size(160px, 60px, white);
     padding: 0 10px;
     margin: 0 20px 0 auto;
     box-sizing: border-box;
@@ -32,20 +30,17 @@
 }
 
 .sidebar {
-  @include mix.size(150px, 250px);
-  background-color: var.$green;
+  @include mix.size(150px, 250px, green);
 }
 
 .main__wrapper {
-  @include mix.size(250px, 250px);
-  background-color: var.$red;
+  @include mix.size(250px, 250px, red);
 
   &__list {
     margin: 40px 0 0 40px;
 
     &__back-ground {
-      @include mix.size(150px, 50px);
-      background-color: var.$white;
+      @include mix.size(150px, 50px, white);
       margin-bottom: 10px;
       padding: 5px;
       box-sizing: border-box;
@@ -58,6 +53,5 @@
 }
 
 .footer {
-  @include mix.size(400px, 100px);
-  background-color: var.$brown;
+  @include mix.size(400px, 100px, brown);
 }
